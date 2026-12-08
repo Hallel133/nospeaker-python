@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nospeaker-python"
+version = "0.1.0"
+description = "Python wrapper for using os6/nospeaker on macOS trackpads"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Hallel133"}]
+keywords = ["macos", "trackpad", "haptic", "nospeaker"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Operating System :: MacOS",
+]
+
+[project.scripts]
+nospeaker-python = "nospeaker_python.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nospeaker_python*"]
